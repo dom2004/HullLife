@@ -11,4 +11,4 @@ jobs:
     steps:
       - uses: actions/checkout@v2
       - name: Copy to host directory
-        run: powershell Copy-Item -Path C:\actions-runner\_work\acw-2-group-project-repo-v2-games5\acw-2-group-project-repo-v2-games5\a64ebb2d-0839-4727-a0f1-95db5eebb91b\551462-Design-Develop-Deploy-24-25-acw-2-group-project-repo-v2-games5-b5f640feee417b356ab46dfda442e82a330ee444* -Destination C:\inetpub\wwwroot -force
+        run: powershell Copy-Item -Path C:\actions-runner\_work\acw-2-group-project-repo-v2-games5* -Destination C:\inetpub\wwwroot -force
