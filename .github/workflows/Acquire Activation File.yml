@@ -8,9 +8,9 @@ jobs:
     steps:
       - name: Request Manual Activation File
         id: getManualLicenseFile
-        uses: game-ui/unity-request-activation-file@v4
+        uses: game-ui/unity-request-activation-file@v2
       - name: Expose As Artifact
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.getManualLicenseFile.outputs.filePath }}
           path: ${{ steps.getManualLicenseFile.outputs.filePath }}
