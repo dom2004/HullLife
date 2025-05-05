@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: ad4990b53a1ca334fb550b40d6a35545
+  - enabled: 1
+    path: Assets/Scenes/Main Hub.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Library.unity
+    guid: 473061bf01308d549a8938e86787d116
+  - enabled: 1
+    path: Assets/Scenes/Shop.unity
+    guid: f67346b197def0f4187895753e0f23ac
+  - enabled: 1
+    path: Assets/Scenes/ScienceBuilding.unity
+    guid: 575ed7dfa3dbfcc42b00d2d84dcc558d
+  - enabled: 1
+    path: Assets/Scenes/Mini Game.unity
+    guid: 7075468e167cf62468db5bbb776b42b9
+  - enabled: 1
+    path: Assets/Scenes/StoreMenu.unity
+    guid: 0c2eb8da28985fd4e81ac0360e004419
+  m_configObjects: {}
