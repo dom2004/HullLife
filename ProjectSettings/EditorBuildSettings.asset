@@ -24,6 +24,6 @@ EditorBuildSettings:
     path: Assets/Scenes/Mini Game.unity
     guid: 7075468e167cf62468db5bbb776b42b9
   - enabled: 1
-    path: Assets/Scenes/StoreMenu.unity
+    path: Assets/Scenes/ScienceGame.unity
     guid: 0c2eb8da28985fd4e81ac0360e004419
   m_configObjects: {}
