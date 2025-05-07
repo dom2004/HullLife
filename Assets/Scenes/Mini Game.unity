@@ -3237,7 +3237,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ball: {fileID: 1681144754}
-  speed: 1.5
+  speed: 2
   followDelay: 0.35
 --- !u!212 &1814848530
 SpriteRenderer:
