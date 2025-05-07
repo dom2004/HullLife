@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class GameManager1 : MonoBehaviour
@@ -19,6 +20,7 @@ public class GameManager1 : MonoBehaviour
     public TextMeshProUGUI scoreText;
     public TextMeshProUGUI highScoreText;
     public Button retry;
+    public Button home;
 
     private float score;
 
@@ -67,6 +69,7 @@ public class GameManager1 : MonoBehaviour
         spawner.gameObject.SetActive(true);
         gameOverText.gameObject.SetActive(false);
         retry.gameObject.SetActive(false);
+        home.gameObject.SetActive(false);
 
         UpdateHighScore();
     }
@@ -80,6 +83,7 @@ public class GameManager1 : MonoBehaviour
         spawner.gameObject.SetActive(false);
         gameOverText.gameObject.SetActive(true);
         retry.gameObject.SetActive(true);
+        home.gameObject.SetActive(true);
 
         UpdateHighScore();
     }
@@ -102,5 +106,10 @@ public class GameManager1 : MonoBehaviour
         }
 
         highScoreText.text = Mathf.FloorToInt(highscore).ToString("D5");
+    }
+
+    public void MainHub()
+    {
+        SceneManager.LoadScene("Main Hub");
     }
 }
