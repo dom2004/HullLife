@@ -3,17 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>Hull Life</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background: #004080;
+            width: 100%;
+            padding: 20px 0;
+            color: white;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            margin: 20px 0 10px;
+        }
+
+        .download-container {
+            margin: 30px 0;
+        }
+
+        .btn {
+            background-color: #0073e6;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 8px;
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #005bb5;
+        }
+
+        .btn i {
+            margin-right: 8px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
 </head>
 <body>
-    <h2 style="text-align:center;">Hull Life</h2>
-    <div style="text-align:center; margin-top: 10px;">
-        <a href="Hull Life.zip" download class="btn" style="font-size:18px;">
-			<i class="fa fa-download"></i> Download Now
-		</a>
-	</div>
-	
-    <h2 style="text-align:center;">Available to download for free!</h2>
+    <header>
+        <h1>Hull Life</h1>
+    </header>
+
+    <div class="download-container">
+        <a href="Hull Life.zip" download class="btn">
+            <i class="fa fa-download"></i> Download Now
+        </a>
+    </div>
+
+    <h2>Available to download for free!</h2>
+
+    <footer>
+        &copy; 2025 Hull Life. All rights reserved.
+    </footer>
 </body>
 </html>
